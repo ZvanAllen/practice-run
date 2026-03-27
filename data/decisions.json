@@ -1,0 +1,1644 @@
+[
+  {
+    "id": "chief_role_offer",
+    "title": "Interim Chief role",
+    "category": "Career",
+    "prompt": "The hospital asks you to step into an interim Chief role after a colleague leaves. It is meaningful, visible work, but the administrative load will spill into evenings.",
+    "minYear": 2,
+    "goalTags": [
+      "leadership"
+    ],
+    "choices": [
+      {
+        "id": "accept",
+        "label": "Accept the role",
+        "summary": "You gain influence and visibility, but your calendar becomes harder to protect.",
+        "effects": {
+          "wellBeing": -6,
+          "relationships": -4,
+          "finance": 3,
+          "fulfillment": 9
+        },
+        "stress": 8,
+        "burnout": 6,
+        "weeklyHours": 6,
+        "timeDebt": 3,
+        "addFlags": [
+          "leader"
+        ],
+        "goalProgress": [
+          "leadership"
+        ]
+      },
+      {
+        "id": "decline",
+        "label": "Decline for now",
+        "summary": "You preserve space, but a visible leadership opportunity passes by.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 3,
+          "finance": -1,
+          "fulfillment": -2
+        },
+        "stress": -2,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1,
+        "removeFlags": [
+          "leader"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wedding_on_call",
+    "title": "Friend's wedding on your call weekend",
+    "category": "Personal Life",
+    "prompt": "A close friend is getting married on a weekend when you are scheduled to be on call. You can work to swap coverage, but not without some cost.",
+    "goalTags": [
+      "friendships",
+      "partner"
+    ],
+    "choices": [
+      {
+        "id": "attend",
+        "label": "Swap call and attend",
+        "summary": "You protect an important relationship and create a memory that matters.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 7,
+          "finance": -2,
+          "fulfillment": -1
+        },
+        "stress": -1,
+        "burnout": -1,
+        "weeklyHours": -2,
+        "timeDebt": -1,
+        "goalProgress": [
+          "friendships"
+        ]
+      },
+      {
+        "id": "stay",
+        "label": "Stay on call",
+        "summary": "You keep the schedule intact, but you miss a milestone and feel it.",
+        "effects": {
+          "wellBeing": -3,
+          "relationships": -6,
+          "finance": 2,
+          "fulfillment": 2
+        },
+        "stress": 2,
+        "burnout": 2,
+        "weeklyHours": 1,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "startup_investment",
+    "title": "Medical startup invitation",
+    "category": "Finance",
+    "prompt": "A colleague invites you to invest in a new medical startup. The opportunity is exciting, but it will require both capital and occasional strategic meetings.",
+    "goalTags": [
+      "business",
+      "financial_independence"
+    ],
+    "choices": [
+      {
+        "id": "invest",
+        "label": "Invest and stay involved",
+        "summary": "You open a possible new income stream, but it adds background complexity.",
+        "effects": {
+          "wellBeing": -1,
+          "relationships": -1,
+          "finance": 6,
+          "fulfillment": 2
+        },
+        "stress": 3,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1,
+        "addFlags": [
+          "side-business"
+        ],
+        "goalProgress": [
+          "business"
+        ]
+      },
+      {
+        "id": "decline",
+        "label": "Decline the offer",
+        "summary": "You keep your life simpler and avoid risk, but you may wonder about the road not taken.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 1,
+          "finance": 0,
+          "fulfillment": 0
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "exhausted_personal_day",
+    "title": "Exhaustion after a relentless stretch",
+    "category": "Health & Well-being",
+    "prompt": "You wake up depleted after several relentless weeks. Cancelling clinic will disappoint patients, but pushing through may deepen the slide.",
+    "repeatable": true,
+    "goalTags": [
+      "work_life_balance"
+    ],
+    "choices": [
+      {
+        "id": "rest",
+        "label": "Take the personal day",
+        "summary": "You interrupt the spiral and recover some margin.",
+        "effects": {
+          "wellBeing": 8,
+          "relationships": 2,
+          "finance": -3,
+          "fulfillment": -2
+        },
+        "stress": -6,
+        "burnout": -5,
+        "weeklyHours": -6,
+        "timeDebt": -3,
+        "goalProgress": [
+          "work_life_balance"
+        ]
+      },
+      {
+        "id": "push",
+        "label": "Push through",
+        "summary": "You keep commitments, but the cost shows up inside the dashboard.",
+        "effects": {
+          "wellBeing": -7,
+          "relationships": -1,
+          "finance": 2,
+          "fulfillment": 3
+        },
+        "stress": 5,
+        "burnout": 6,
+        "weeklyHours": 2,
+        "timeDebt": 2
+      }
+    ]
+  },
+  {
+    "id": "weekend_hiking_trip",
+    "title": "Weekend hiking trip",
+    "category": "Leisure & Development",
+    "prompt": "Friends invite you on a weekend hiking trip. You could use the time to recharge, but there is also charting and admin work waiting.",
+    "repeatable": true,
+    "goalTags": [
+      "team_sports",
+      "friendships",
+      "fitness"
+    ],
+    "choices": [
+      {
+        "id": "join",
+        "label": "Go on the trip",
+        "summary": "You reconnect with people and movement instead of another weekend of catch-up work.",
+        "effects": {
+          "wellBeing": 5,
+          "relationships": 4,
+          "finance": -1,
+          "fulfillment": 0
+        },
+        "stress": -2,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1,
+        "goalProgress": [
+          "team_sports",
+          "friendships",
+          "fitness"
+        ]
+      },
+      {
+        "id": "stay",
+        "label": "Stay home and work",
+        "summary": "You gain a little control over work tasks, but lose a recovery opportunity.",
+        "effects": {
+          "wellBeing": -2,
+          "relationships": -3,
+          "finance": 1,
+          "fulfillment": 2
+        },
+        "stress": 2,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "teaching_residents_block",
+    "title": "Longitudinal resident teaching",
+    "category": "Career",
+    "prompt": "You are invited to become a regular resident preceptor for a longitudinal teaching block. The work is meaningful, but it adds a steady educational responsibility.",
+    "goalTags": [
+      "teaching"
+    ],
+    "choices": [
+      {
+        "id": "accept",
+        "label": "Say yes to teaching",
+        "summary": "Your educator identity grows, and learners start seeking you out.",
+        "effects": {
+          "wellBeing": -1,
+          "relationships": 2,
+          "finance": -1,
+          "fulfillment": 7
+        },
+        "stress": 2,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1,
+        "addFlags": [
+          "teaching-track"
+        ],
+        "goalProgress": [
+          "teaching"
+        ]
+      },
+      {
+        "id": "decline",
+        "label": "Decline for now",
+        "summary": "You keep space in the schedule, but do not build that teaching lane yet.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 0,
+          "finance": 0,
+          "fulfillment": -2
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "research_collaboration",
+    "title": "Research collaboration",
+    "category": "Career",
+    "prompt": "A colleague offers you a role on a family medicine research project. The question matters to you, but deadlines will arrive on top of clinical work.",
+    "goalTags": [
+      "research"
+    ],
+    "choices": [
+      {
+        "id": "join",
+        "label": "Join the collaboration",
+        "summary": "You become part of something intellectually meaningful, with some extra load.",
+        "effects": {
+          "wellBeing": -2,
+          "relationships": -1,
+          "finance": 0,
+          "fulfillment": 8
+        },
+        "stress": 3,
+        "burnout": 2,
+        "weeklyHours": 3,
+        "timeDebt": 1,
+        "addFlags": [
+          "research-track"
+        ],
+        "goalProgress": [
+          "research"
+        ]
+      },
+      {
+        "id": "pass",
+        "label": "Pass this round",
+        "summary": "You keep your current scope more manageable, but scholarship stays in the background.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 1,
+          "finance": 0,
+          "fulfillment": -2
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "new_baby_timing",
+    "title": "Family planning during a heavy season",
+    "category": "Personal Life",
+    "prompt": "You and your partner are considering trying for a baby, but your current schedule still includes call and weekend work.",
+    "requiredProfileTags": [
+      "partnered"
+    ],
+    "goalTags": [
+      "children",
+      "work_life_balance"
+    ],
+    "choices": [
+      {
+        "id": "now",
+        "label": "Move ahead now",
+        "summary": "You honour an important personal priority, even though it will increase complexity.",
+        "effects": {
+          "wellBeing": -3,
+          "relationships": 6,
+          "finance": -4,
+          "fulfillment": 1
+        },
+        "stress": 5,
+        "burnout": 2,
+        "weeklyHours": 4,
+        "timeDebt": 2,
+        "addFlags": [
+          "parent"
+        ],
+        "goalProgress": [
+          "children"
+        ]
+      },
+      {
+        "id": "later",
+        "label": "Delay until a lighter season",
+        "summary": "You buy time and steadier bandwidth, but the choice feels emotionally mixed.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": -1,
+          "finance": 1,
+          "fulfillment": 0
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "aging_parent_fall",
+    "title": "Aging parent needs more support",
+    "category": "Personal Life",
+    "prompt": "An aging parent has a fall and now needs more coordination, appointments, and check-ins. Family members look to you because you understand the system.",
+    "goalTags": [
+      "aging_family"
+    ],
+    "choices": [
+      {
+        "id": "primary",
+        "label": "Become the primary organizer",
+        "summary": "You show up in a major way, but caregiving starts competing with other commitments.",
+        "effects": {
+          "wellBeing": -2,
+          "relationships": 5,
+          "finance": -2,
+          "fulfillment": 1
+        },
+        "stress": 4,
+        "burnout": 2,
+        "weeklyHours": 3,
+        "timeDebt": 2,
+        "addFlags": [
+          "caregiver"
+        ],
+        "goalProgress": [
+          "aging_family"
+        ]
+      },
+      {
+        "id": "shared",
+        "label": "Share tasks and add outside help",
+        "summary": "You still support your family, but with a more distributed approach.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 2,
+          "finance": -1,
+          "fulfillment": 0
+        },
+        "stress": 1,
+        "burnout": 0,
+        "weeklyHours": 1,
+        "timeDebt": 0,
+        "goalProgress": [
+          "aging_family"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remote_locum_offer",
+    "title": "Remote community locum",
+    "category": "Career",
+    "prompt": "A remote community asks if you can cover a short locum. The work would be meaningful and broaden your perspective, but it pulls you away from home systems.",
+    "minYear": 1,
+    "goalTags": [
+      "travel",
+      "volunteering",
+      "advocacy"
+    ],
+    "choices": [
+      {
+        "id": "take",
+        "label": "Take the locum",
+        "summary": "You gain perspective, service, and a memorable professional chapter.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": -2,
+          "finance": 4,
+          "fulfillment": 6
+        },
+        "stress": 2,
+        "burnout": 0,
+        "weeklyHours": 2,
+        "timeDebt": 1,
+        "addFlags": [
+          "community-anchor"
+        ],
+        "goalProgress": [
+          "travel",
+          "volunteering"
+        ]
+      },
+      {
+        "id": "decline",
+        "label": "Decline and stay local",
+        "summary": "You keep continuity at home, but miss the stretch opportunity.",
+        "effects": {
+          "wellBeing": 0,
+          "relationships": 1,
+          "finance": 0,
+          "fulfillment": -1
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "clinic_buy_in",
+    "title": "Clinic equity opportunity",
+    "category": "Finance",
+    "prompt": "You are offered a chance to buy equity in your clinic. It could strengthen long-term financial position, but ownership comes with operational headaches.",
+    "minYear": 3,
+    "goalTags": [
+      "business",
+      "home_ownership",
+      "financial_independence"
+    ],
+    "choices": [
+      {
+        "id": "buy",
+        "label": "Buy into the clinic",
+        "summary": "You gain ownership and upside, but operations now follow you home.",
+        "effects": {
+          "wellBeing": -1,
+          "relationships": -1,
+          "finance": 7,
+          "fulfillment": 4
+        },
+        "stress": 3,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1,
+        "addFlags": [
+          "clinic-owner"
+        ],
+        "goalProgress": [
+          "business",
+          "financial_independence"
+        ]
+      },
+      {
+        "id": "stay",
+        "label": "Stay an employee",
+        "summary": "You keep your role cleaner and preserve flexibility.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 1,
+          "finance": 0,
+          "fulfillment": 0
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "hospital_coverage_expansion",
+    "title": "Hospital coverage expansion",
+    "category": "Career",
+    "prompt": "Because of staffing gaps, the hospital asks whether you can expand your inpatient coverage for the next few months.",
+    "requiredProfileTags": [
+      "hospitalWork"
+    ],
+    "goalTags": [
+      "leadership",
+      "financial_independence"
+    ],
+    "choices": [
+      {
+        "id": "expand",
+        "label": "Expand coverage",
+        "summary": "You are helpful and visible, but the weeks become more crowded and fragile.",
+        "effects": {
+          "wellBeing": -5,
+          "relationships": -3,
+          "finance": 4,
+          "fulfillment": 5
+        },
+        "stress": 6,
+        "burnout": 5,
+        "weeklyHours": 6,
+        "timeDebt": 3,
+        "addFlags": [
+          "inpatient-rounds"
+        ],
+        "goalProgress": [
+          "leadership"
+        ]
+      },
+      {
+        "id": "hold",
+        "label": "Hold your boundary",
+        "summary": "You disappoint the system a little, but protect the rest of your life.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 2,
+          "finance": -1,
+          "fulfillment": -1
+        },
+        "stress": -2,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1
+      }
+    ]
+  },
+  {
+    "id": "er_shift_gap",
+    "title": "Gap in the ER rota",
+    "category": "Career",
+    "prompt": "A colleague is suddenly off sick, and the emergency department asks if you can absorb extra shifts for the month.",
+    "requiredProfileTags": [
+      "erWork"
+    ],
+    "goalTags": [
+      "financial_independence"
+    ],
+    "choices": [
+      {
+        "id": "fill",
+        "label": "Pick up the extra shifts",
+        "summary": "Your income jumps, but the after-effects land in sleep, energy, and home life.",
+        "effects": {
+          "wellBeing": -4,
+          "relationships": -2,
+          "finance": 5,
+          "fulfillment": 2
+        },
+        "stress": 5,
+        "burnout": 4,
+        "weeklyHours": 4,
+        "timeDebt": 2,
+        "addFlags": [
+          "er-heavy"
+        ]
+      },
+      {
+        "id": "protect",
+        "label": "Protect your current schedule",
+        "summary": "You leave money on the table, but preserve more continuity elsewhere.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 1,
+          "finance": -1,
+          "fulfillment": 0
+        },
+        "stress": -2,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1
+      }
+    ]
+  },
+  {
+    "id": "obstetrics_growth",
+    "title": "Obstetrics continuity request",
+    "category": "Career",
+    "prompt": "More patients are asking you to continue or expand your obstetrics role because they value continuity with you.",
+    "requiredProfileTags": [
+      "obWork"
+    ],
+    "goalTags": [
+      "leadership",
+      "children"
+    ],
+    "choices": [
+      {
+        "id": "grow",
+        "label": "Grow the obstetrics service",
+        "summary": "The work is meaningful and identity-shaping, but call intensifies.",
+        "effects": {
+          "wellBeing": -4,
+          "relationships": -3,
+          "finance": 3,
+          "fulfillment": 6
+        },
+        "stress": 5,
+        "burnout": 4,
+        "weeklyHours": 5,
+        "timeDebt": 2,
+        "addFlags": [
+          "obstetrics-call"
+        ]
+      },
+      {
+        "id": "cap",
+        "label": "Cap the service",
+        "summary": "You preserve capacity, though with some guilt about turning people away.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 1,
+          "finance": -1,
+          "fulfillment": -1
+        },
+        "stress": -2,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1
+      }
+    ]
+  },
+  {
+    "id": "staff_conflict",
+    "title": "Staff conflict in the clinic",
+    "category": "Career",
+    "prompt": "A conflict between front-desk staff is beginning to affect patient flow and morale. You can handle it personally or redesign the support structure around it.",
+    "repeatable": true,
+    "choices": [
+      {
+        "id": "mediate",
+        "label": "Mediate it yourself",
+        "summary": "You stabilize the day, but add one more invisible burden to your own plate.",
+        "effects": {
+          "wellBeing": -2,
+          "relationships": 2,
+          "finance": 0,
+          "fulfillment": 2
+        },
+        "stress": 3,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1
+      },
+      {
+        "id": "admin",
+        "label": "Bring in admin help",
+        "summary": "You spend a little money now to create more sustainable clinic flow.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 1,
+          "finance": -2,
+          "fulfillment": 1
+        },
+        "stress": -2,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1,
+        "addFlags": [
+          "admin-support"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advocacy_campaign",
+    "title": "Join a community advocacy campaign",
+    "category": "Community",
+    "prompt": "A local coalition asks if you will publicly support a campaign connecting housing and health. You believe in the issue, but your name and time will now be attached to it.",
+    "goalTags": [
+      "advocacy"
+    ],
+    "choices": [
+      {
+        "id": "lead",
+        "label": "Take a visible role",
+        "summary": "Your work reaches beyond the clinic and into systems change.",
+        "effects": {
+          "wellBeing": -1,
+          "relationships": 2,
+          "finance": -1,
+          "fulfillment": 7
+        },
+        "stress": 3,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1,
+        "addFlags": [
+          "community-anchor"
+        ],
+        "goalProgress": [
+          "advocacy"
+        ]
+      },
+      {
+        "id": "support",
+        "label": "Support quietly from the sidelines",
+        "summary": "You stay connected to the cause without turning it into another major lane.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 1,
+          "finance": 0,
+          "fulfillment": 2
+        },
+        "stress": 0,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0,
+        "goalProgress": [
+          "advocacy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "green_clinic_upgrade",
+    "title": "Greener clinic operations",
+    "category": "Community",
+    "prompt": "You identify several ways to reduce waste and improve sustainability in the clinic, but the upgrades require modest investment and attention.",
+    "goalTags": [
+      "sustainability",
+      "business"
+    ],
+    "choices": [
+      {
+        "id": "invest",
+        "label": "Invest now",
+        "summary": "You align practice operations more closely with your values.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 1,
+          "finance": -3,
+          "fulfillment": 4
+        },
+        "stress": 1,
+        "burnout": 0,
+        "weeklyHours": 1,
+        "timeDebt": 0,
+        "goalProgress": [
+          "sustainability"
+        ]
+      },
+      {
+        "id": "wait",
+        "label": "Wait until next budget cycle",
+        "summary": "You keep cash and bandwidth for now, but defer a values-based improvement.",
+        "effects": {
+          "wellBeing": 0,
+          "relationships": 0,
+          "finance": 1,
+          "fulfillment": -1
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "creative_sabbatical_course",
+    "title": "Creative retreat",
+    "category": "Leisure & Development",
+    "prompt": "You are offered a place in a short writing or music retreat that would genuinely refill you, but it means stepping away from work for a week.",
+    "goalTags": [
+      "creative_hobbies",
+      "spiritual_growth"
+    ],
+    "choices": [
+      {
+        "id": "go",
+        "label": "Go on the retreat",
+        "summary": "You reconnect with a part of yourself that medicine alone does not hold.",
+        "effects": {
+          "wellBeing": 6,
+          "relationships": 2,
+          "finance": -2,
+          "fulfillment": 1
+        },
+        "stress": -4,
+        "burnout": -3,
+        "weeklyHours": -3,
+        "timeDebt": -2,
+        "addFlags": [
+          "creative-practice"
+        ],
+        "goalProgress": [
+          "creative_hobbies",
+          "spiritual_growth"
+        ]
+      },
+      {
+        "id": "skip",
+        "label": "Skip it this year",
+        "summary": "You stay available, but the creative part of your life shrinks a bit more.",
+        "effects": {
+          "wellBeing": -2,
+          "relationships": 0,
+          "finance": 1,
+          "fulfillment": 1
+        },
+        "stress": 1,
+        "burnout": 1,
+        "weeklyHours": 1,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "partner_job_move",
+    "title": "Partner's job offer in another city",
+    "category": "Personal Life",
+    "prompt": "Your partner is offered a meaningful job in another city. Supporting the move would mean redesigning your practice, at least temporarily.",
+    "requiredProfileTags": [
+      "partnered"
+    ],
+    "goalTags": [
+      "partner",
+      "travel",
+      "work_life_balance"
+    ],
+    "choices": [
+      {
+        "id": "move",
+        "label": "Move with them and redesign practice",
+        "summary": "You prioritize the relationship, but accept short-term professional disruption.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 8,
+          "finance": -3,
+          "fulfillment": -2
+        },
+        "stress": 3,
+        "burnout": 0,
+        "weeklyHours": -2,
+        "timeDebt": -1,
+        "addFlags": [
+          "flex-schedule"
+        ],
+        "goalProgress": [
+          "partner",
+          "travel"
+        ]
+      },
+      {
+        "id": "stay",
+        "label": "Stay and commute the relationship",
+        "summary": "You protect your current professional setup, but relational strain increases.",
+        "effects": {
+          "wellBeing": -3,
+          "relationships": -7,
+          "finance": 2,
+          "fulfillment": 2
+        },
+        "stress": 4,
+        "burnout": 2,
+        "weeklyHours": 1,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "sports_league_invite",
+    "title": "Recreational league invite",
+    "category": "Leisure & Development",
+    "prompt": "Friends invite you to join a regular recreational sports league. It is a small recurring commitment, but could become an anchor in your week.",
+    "repeatable": true,
+    "goalTags": [
+      "team_sports",
+      "fitness",
+      "friendships"
+    ],
+    "choices": [
+      {
+        "id": "join",
+        "label": "Join the league",
+        "summary": "A modest routine starts protecting movement, friendship, and fun.",
+        "effects": {
+          "wellBeing": 4,
+          "relationships": 3,
+          "finance": -1,
+          "fulfillment": 0
+        },
+        "stress": -2,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1,
+        "addFlags": [
+          "fitness-habit"
+        ],
+        "goalProgress": [
+          "team_sports",
+          "fitness",
+          "friendships"
+        ]
+      },
+      {
+        "id": "decline",
+        "label": "Decline for now",
+        "summary": "You keep the calendar open, but default back to work filling the space.",
+        "effects": {
+          "wellBeing": -1,
+          "relationships": -2,
+          "finance": 0,
+          "fulfillment": 1
+        },
+        "stress": 1,
+        "burnout": 0,
+        "weeklyHours": 1,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "home_down_payment",
+    "title": "Down payment decision",
+    "category": "Finance",
+    "prompt": "A financial planner tells you that with a few trade-offs you could make a down payment this year, or you could keep renting and accelerate debt reduction.",
+    "minYear": 4,
+    "goalTags": [
+      "home_ownership",
+      "debt_reduction"
+    ],
+    "choices": [
+      {
+        "id": "buy",
+        "label": "Buy the home now",
+        "summary": "You gain a different kind of stability, though it tightens the near-term budget.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 2,
+          "finance": -2,
+          "fulfillment": 1
+        },
+        "stress": 2,
+        "burnout": 0,
+        "weeklyHours": 1,
+        "timeDebt": 0,
+        "goalProgress": [
+          "home_ownership"
+        ]
+      },
+      {
+        "id": "wait",
+        "label": "Wait and reduce debt first",
+        "summary": "You delay ownership, but improve flexibility and resilience.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 1,
+          "finance": 3,
+          "fulfillment": 0
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0,
+        "goalProgress": [
+          "debt_reduction"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "friend_reunion_trip",
+    "title": "Old friends reunion",
+    "category": "Personal Life",
+    "prompt": "A group of old friends is organizing a reunion trip. You have missed the last few gatherings and feel yourself drifting from that part of life.",
+    "goalTags": [
+      "friendships",
+      "travel"
+    ],
+    "choices": [
+      {
+        "id": "go",
+        "label": "Go on the trip",
+        "summary": "You restore connection and step outside your professional bubble.",
+        "effects": {
+          "wellBeing": 3,
+          "relationships": 6,
+          "finance": -2,
+          "fulfillment": 0
+        },
+        "stress": -2,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1,
+        "goalProgress": [
+          "friendships",
+          "travel"
+        ]
+      },
+      {
+        "id": "cancel",
+        "label": "Cancel again",
+        "summary": "The calendar stays efficient, but your social world narrows a little more.",
+        "effects": {
+          "wellBeing": -2,
+          "relationships": -5,
+          "finance": 1,
+          "fulfillment": 1
+        },
+        "stress": 2,
+        "burnout": 1,
+        "weeklyHours": 1,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "therapy_or_coaching",
+    "title": "Therapy or coaching",
+    "category": "Health & Well-being",
+    "prompt": "A trusted mentor suggests therapy or coaching. It will take time and money, but might change how you carry the rest of your work.",
+    "goalTags": [
+      "work_life_balance",
+      "spiritual_growth"
+    ],
+    "choices": [
+      {
+        "id": "start",
+        "label": "Start therapy or coaching",
+        "summary": "You choose deliberate support instead of white-knuckling the next season.",
+        "effects": {
+          "wellBeing": 5,
+          "relationships": 2,
+          "finance": -1,
+          "fulfillment": 1
+        },
+        "stress": -4,
+        "burnout": -3,
+        "weeklyHours": 1,
+        "timeDebt": 0,
+        "addFlags": [
+          "therapy-routine"
+        ],
+        "goalProgress": [
+          "work_life_balance"
+        ]
+      },
+      {
+        "id": "avoid",
+        "label": "Keep muddling through",
+        "summary": "Nothing changes structurally, and the underlying strain stays yours to absorb.",
+        "effects": {
+          "wellBeing": -3,
+          "relationships": 0,
+          "finance": 0,
+          "fulfillment": 0
+        },
+        "stress": 2,
+        "burnout": 2,
+        "weeklyHours": 0,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "community_board_seat",
+    "title": "Community health board seat",
+    "category": "Community",
+    "prompt": "You are invited to join the board of a local community health organization. The seat fits your values, but it adds another standing responsibility.",
+    "minYear": 4,
+    "goalTags": [
+      "leadership",
+      "volunteering"
+    ],
+    "choices": [
+      {
+        "id": "accept",
+        "label": "Accept the seat",
+        "summary": "You widen your sphere of influence and contribution.",
+        "effects": {
+          "wellBeing": -1,
+          "relationships": 2,
+          "finance": 0,
+          "fulfillment": 6
+        },
+        "stress": 2,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1,
+        "addFlags": [
+          "community-anchor"
+        ],
+        "goalProgress": [
+          "leadership",
+          "volunteering"
+        ]
+      },
+      {
+        "id": "decline",
+        "label": "Decline politely",
+        "summary": "You protect time, though you do not grow that community role.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 0,
+          "finance": 0,
+          "fulfillment": -1
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "research_grant_revision",
+    "title": "Grant revision request",
+    "category": "Career",
+    "prompt": "A reviewer invites you to revise and resubmit a project you care about. It is not a guarantee, but it is a real opening.",
+    "minYear": 2,
+    "goalTags": [
+      "research"
+    ],
+    "choices": [
+      {
+        "id": "revise",
+        "label": "Resubmit the grant",
+        "summary": "You stay in the game and push the work forward.",
+        "effects": {
+          "wellBeing": -2,
+          "relationships": 0,
+          "finance": 0,
+          "fulfillment": 6
+        },
+        "stress": 3,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1,
+        "goalProgress": [
+          "research"
+        ]
+      },
+      {
+        "id": "release",
+        "label": "Let it go",
+        "summary": "You choose space over persistence, even if it stings a bit.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 1,
+          "finance": 0,
+          "fulfillment": -2
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "financial_planner_reset",
+    "title": "Structured financial reset",
+    "category": "Finance",
+    "prompt": "A financial planner offers a structured savings and debt plan. It will require attention and some spending changes, but could reduce ambient stress.",
+    "repeatable": true,
+    "goalTags": [
+      "financial_independence",
+      "debt_reduction"
+    ],
+    "choices": [
+      {
+        "id": "plan",
+        "label": "Adopt the plan",
+        "summary": "You create a more intentional financial system.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 1,
+          "finance": 5,
+          "fulfillment": 1
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0,
+        "addFlags": [
+          "financial-plan"
+        ],
+        "goalProgress": [
+          "financial_independence",
+          "debt_reduction"
+        ]
+      },
+      {
+        "id": "ignore",
+        "label": "Ignore it for now",
+        "summary": "You postpone the work and keep flying mostly by feel.",
+        "effects": {
+          "wellBeing": 0,
+          "relationships": 0,
+          "finance": -1,
+          "fulfillment": 0
+        },
+        "stress": 1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "emr_overhaul",
+    "title": "EMR transition",
+    "category": "Career",
+    "prompt": "Your clinic is switching EMRs, and the learning curve will be rough for at least a month. You can lead the transition or stay minimally involved.",
+    "choices": [
+      {
+        "id": "lead",
+        "label": "Lead the transition",
+        "summary": "You help the team adapt, but absorb much of the hidden burden.",
+        "effects": {
+          "wellBeing": -3,
+          "relationships": -1,
+          "finance": 0,
+          "fulfillment": 4
+        },
+        "stress": 5,
+        "burnout": 2,
+        "weeklyHours": 4,
+        "timeDebt": 2,
+        "addFlags": [
+          "admin-support"
+        ]
+      },
+      {
+        "id": "minimal",
+        "label": "Keep a minimal role",
+        "summary": "You let others carry more of the process, preserving capacity.",
+        "effects": {
+          "wellBeing": 0,
+          "relationships": 1,
+          "finance": 0,
+          "fulfillment": 1
+        },
+        "stress": 1,
+        "burnout": 0,
+        "weeklyHours": 1,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "resident_seeks_mentor",
+    "title": "Resident asks you to mentor them",
+    "category": "Career",
+    "prompt": "A resident asks if you can become their formal mentor. You know the role could matter, but it will only work if you actually make room for it.",
+    "minYear": 2,
+    "goalTags": [
+      "teaching",
+      "leadership"
+    ],
+    "choices": [
+      {
+        "id": "mentor",
+        "label": "Say yes",
+        "summary": "You invest in someone else's path and deepen your own identity as a guide.",
+        "effects": {
+          "wellBeing": 0,
+          "relationships": 2,
+          "finance": 0,
+          "fulfillment": 5
+        },
+        "stress": 1,
+        "burnout": 0,
+        "weeklyHours": 1,
+        "timeDebt": 0,
+        "addFlags": [
+          "teaching-track"
+        ],
+        "goalProgress": [
+          "teaching",
+          "leadership"
+        ]
+      },
+      {
+        "id": "not_now",
+        "label": "Say not now",
+        "summary": "You preserve bandwidth, but leave that relational opportunity unopened.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 0,
+          "finance": 0,
+          "fulfillment": -1
+        },
+        "stress": -1,
+        "burnout": 0,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "vacation_window",
+    "title": "A real vacation window appears",
+    "category": "Health & Well-being",
+    "prompt": "A genuine vacation window opens in the calendar if you book it now. If you do not, work will almost certainly fill the space.",
+    "repeatable": true,
+    "goalTags": [
+      "travel",
+      "work_life_balance"
+    ],
+    "choices": [
+      {
+        "id": "book",
+        "label": "Book the vacation",
+        "summary": "You choose restoration before the slot disappears.",
+        "effects": {
+          "wellBeing": 7,
+          "relationships": 4,
+          "finance": -3,
+          "fulfillment": 0
+        },
+        "stress": -5,
+        "burnout": -4,
+        "weeklyHours": -3,
+        "timeDebt": -2,
+        "goalProgress": [
+          "travel",
+          "work_life_balance"
+        ]
+      },
+      {
+        "id": "defer",
+        "label": "Let work fill the gap",
+        "summary": "You stay productive, but lose a high-value recovery chance.",
+        "effects": {
+          "wellBeing": -4,
+          "relationships": -2,
+          "finance": 1,
+          "fulfillment": 2
+        },
+        "stress": 3,
+        "burnout": 3,
+        "weeklyHours": 2,
+        "timeDebt": 2
+      }
+    ]
+  },
+  {
+    "id": "practice_efficiency_audit",
+    "title": "Practice efficiency redesign",
+    "category": "Career",
+    "prompt": "A consultant shows you several ways to redesign clinic flow and delegate more work. It will take energy now to save energy later.",
+    "repeatable": true,
+    "goalTags": [
+      "work_life_balance",
+      "business"
+    ],
+    "choices": [
+      {
+        "id": "implement",
+        "label": "Implement the redesign",
+        "summary": "You invest upfront effort to build a more sustainable system.",
+        "effects": {
+          "wellBeing": 4,
+          "relationships": 1,
+          "finance": -2,
+          "fulfillment": 2
+        },
+        "stress": -3,
+        "burnout": -2,
+        "weeklyHours": -4,
+        "timeDebt": -3,
+        "addFlags": [
+          "admin-support",
+          "flex-schedule"
+        ],
+        "goalProgress": [
+          "work_life_balance",
+          "business"
+        ]
+      },
+      {
+        "id": "delay",
+        "label": "Keep the current system",
+        "summary": "Nothing changes, and the familiar friction continues.",
+        "effects": {
+          "wellBeing": -1,
+          "relationships": -1,
+          "finance": 0,
+          "fulfillment": 0
+        },
+        "stress": 2,
+        "burnout": 1,
+        "weeklyHours": 1,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "school_play_conflict",
+    "title": "School performance vs clinic meeting",
+    "category": "Personal Life",
+    "prompt": "Your child has a school performance on the same evening as a long-booked clinic meeting. You cannot fully do both.",
+    "requiredProfileTags": [
+      "hasChildren"
+    ],
+    "goalTags": [
+      "children",
+      "work_life_balance"
+    ],
+    "choices": [
+      {
+        "id": "attend",
+        "label": "Attend the performance",
+        "summary": "You send a clear signal about what matters, even if work feels messier afterward.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 7,
+          "finance": -1,
+          "fulfillment": -1
+        },
+        "stress": -1,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1,
+        "goalProgress": [
+          "children",
+          "work_life_balance"
+        ]
+      },
+      {
+        "id": "meeting",
+        "label": "Keep the meeting",
+        "summary": "You maintain professional continuity, but the personal cost lands later.",
+        "effects": {
+          "wellBeing": -2,
+          "relationships": -7,
+          "finance": 1,
+          "fulfillment": 3
+        },
+        "stress": 2,
+        "burnout": 1,
+        "weeklyHours": 1,
+        "timeDebt": 1
+      }
+    ]
+  },
+  {
+    "id": "moonlighting_offer",
+    "title": "Regular moonlighting offer",
+    "category": "Finance",
+    "prompt": "A colleague offers you regular moonlighting shifts that would accelerate savings. They fit into the edges of the week, but they still take those edges.",
+    "repeatable": true,
+    "goalTags": [
+      "financial_independence",
+      "debt_reduction"
+    ],
+    "choices": [
+      {
+        "id": "take",
+        "label": "Take the extra shifts",
+        "summary": "Money improves, but your recovery margins shrink.",
+        "effects": {
+          "wellBeing": -4,
+          "relationships": -3,
+          "finance": 6,
+          "fulfillment": 1
+        },
+        "stress": 4,
+        "burnout": 3,
+        "weeklyHours": 4,
+        "timeDebt": 2,
+        "addFlags": [
+          "side-business"
+        ],
+        "goalProgress": [
+          "financial_independence",
+          "debt_reduction"
+        ]
+      },
+      {
+        "id": "decline",
+        "label": "Decline the extra work",
+        "summary": "You preserve capacity and accept a slower financial path.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 1,
+          "finance": -1,
+          "fulfillment": 0
+        },
+        "stress": -1,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1
+      }
+    ]
+  },
+  {
+    "id": "balint_group",
+    "title": "Monthly reflection group",
+    "category": "Health & Well-being",
+    "prompt": "You are invited to a monthly Balint or peer reflection group. It is one more thing to schedule, but it might change how you metabolize difficult weeks.",
+    "repeatable": true,
+    "goalTags": [
+      "spiritual_growth",
+      "work_life_balance"
+    ],
+    "choices": [
+      {
+        "id": "join",
+        "label": "Join the group",
+        "summary": "You give yourself a structured place to reflect instead of only absorb.",
+        "effects": {
+          "wellBeing": 4,
+          "relationships": 3,
+          "finance": 0,
+          "fulfillment": 2
+        },
+        "stress": -3,
+        "burnout": -2,
+        "weeklyHours": 1,
+        "timeDebt": 0,
+        "goalProgress": [
+          "spiritual_growth",
+          "work_life_balance"
+        ]
+      },
+      {
+        "id": "skip",
+        "label": "Skip it",
+        "summary": "You save the hour now, but keep processing everything alone.",
+        "effects": {
+          "wellBeing": -1,
+          "relationships": -1,
+          "finance": 0,
+          "fulfillment": 0
+        },
+        "stress": 1,
+        "burnout": 1,
+        "weeklyHours": 0,
+        "timeDebt": 0
+      }
+    ]
+  },
+  {
+    "id": "volunteer_clinic_weekend",
+    "title": "Weekend community clinic",
+    "category": "Community",
+    "prompt": "A free community clinic needs weekend volunteers. The work clearly matters, but it will use time you might otherwise protect for yourself or family.",
+    "repeatable": true,
+    "goalTags": [
+      "volunteering",
+      "advocacy"
+    ],
+    "choices": [
+      {
+        "id": "volunteer",
+        "label": "Volunteer this month",
+        "summary": "You contribute meaningfully, with some added strain.",
+        "effects": {
+          "wellBeing": 1,
+          "relationships": 2,
+          "finance": -1,
+          "fulfillment": 5
+        },
+        "stress": 2,
+        "burnout": 1,
+        "weeklyHours": 2,
+        "timeDebt": 1,
+        "goalProgress": [
+          "volunteering",
+          "advocacy"
+        ]
+      },
+      {
+        "id": "rest",
+        "label": "Protect the weekend",
+        "summary": "You preserve recovery and relationship time, while letting others cover this round.",
+        "effects": {
+          "wellBeing": 2,
+          "relationships": 3,
+          "finance": 0,
+          "fulfillment": 0
+        },
+        "stress": -1,
+        "burnout": -1,
+        "weeklyHours": -1,
+        "timeDebt": -1
+      }
+    ]
+  }
+]

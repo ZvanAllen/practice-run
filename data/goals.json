@@ -1,0 +1,122 @@
+[
+  {
+    "id": "partner",
+    "label": "Finding or sustaining a partner",
+    "group": "Personal",
+    "description": "Build a healthy intimate relationship and protect time for it."
+  },
+  {
+    "id": "children",
+    "label": "Having children",
+    "group": "Personal",
+    "description": "Create space for parenting, caregiving, and family growth."
+  },
+  {
+    "id": "team_sports",
+    "label": "Enjoying team sports",
+    "group": "Lifestyle",
+    "description": "Stay connected to recreation, movement, and team-based hobbies."
+  },
+  {
+    "id": "travel",
+    "label": "Traveling",
+    "group": "Lifestyle",
+    "description": "Make room for exploration, vacations, or meaningful trips."
+  },
+  {
+    "id": "teaching",
+    "label": "Teaching",
+    "group": "Professional",
+    "description": "Develop as an educator, preceptor, or mentor."
+  },
+  {
+    "id": "research",
+    "label": "Conducting research",
+    "group": "Professional",
+    "description": "Participate in scholarship, inquiry, and evidence generation."
+  },
+  {
+    "id": "leadership",
+    "label": "Leadership roles",
+    "group": "Professional",
+    "description": "Take on visible responsibility in teams, institutions, or communities."
+  },
+  {
+    "id": "volunteering",
+    "label": "Volunteering",
+    "group": "Community",
+    "description": "Contribute time and effort to community causes beyond paid work."
+  },
+  {
+    "id": "financial_independence",
+    "label": "Financial independence",
+    "group": "Financial",
+    "description": "Build long-term financial stability and freedom of choice."
+  },
+  {
+    "id": "work_life_balance",
+    "label": "Work-life balance",
+    "group": "Lifestyle",
+    "description": "Build a sustainable rhythm between career and personal life."
+  },
+  {
+    "id": "business",
+    "label": "Exploring business opportunities",
+    "group": "Financial",
+    "description": "Experiment with ownership, innovation, or entrepreneurship."
+  },
+  {
+    "id": "friendships",
+    "label": "Maintaining close friendships",
+    "group": "Personal",
+    "description": "Protect social ties outside of work and home responsibilities."
+  },
+  {
+    "id": "aging_family",
+    "label": "Caring for aging family members",
+    "group": "Personal",
+    "description": "Show up for family caregiving in a way that feels intentional."
+  },
+  {
+    "id": "fitness",
+    "label": "Achieving physical fitness",
+    "group": "Lifestyle",
+    "description": "Invest in movement, recovery, and physical health."
+  },
+  {
+    "id": "advocacy",
+    "label": "Advocacy and social justice",
+    "group": "Community",
+    "description": "Use your voice to influence systems and promote equity."
+  },
+  {
+    "id": "sustainability",
+    "label": "Environmental sustainability",
+    "group": "Community",
+    "description": "Make values-based choices around climate and stewardship."
+  },
+  {
+    "id": "spiritual_growth",
+    "label": "Spiritual or reflective growth",
+    "group": "Lifestyle",
+    "description": "Maintain reflective, spiritual, or contemplative practices."
+  },
+  {
+    "id": "creative_hobbies",
+    "label": "Creative hobbies",
+    "group": "Lifestyle",
+    "description": "Keep writing, art, music, or other creative practices alive."
+  },
+  {
+    "id": "home_ownership",
+    "label": "Owning a home",
+    "group": "Financial",
+    "description": "Work toward housing stability or home ownership."
+  },
+  {
+    "id": "debt_reduction",
+    "label": "Minimizing debt",
+    "group": "Financial",
+    "description": "Reduce debt and build financial security over time."
+  }
+]
